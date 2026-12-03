@@ -2,6 +2,8 @@
 
 Public-source review, 3 December 2026. The connection under study is hydrogen export from the electrolyser.
 
+The later [parcel selection](site-selection.md) replaces De Marne 61 with BWD01 C 77 for concept design. The connection principles below describe the initial screen. C 77 is about 1.67 km from the nearest recorded natural-gas line and has no confirmed hydrogen connection.
+
 ## Where to start
 
 **Put De Marne 61 into the first route study.** It is the named 9,557 m² candidate in the Bolsward-West search area. From its address point it is about 1.4 km in a straight line to UCC Coffee on Koopman Heeresweg, near the northern cluster of potential industrial buyers. Test a dedicated hydrogen line to that cluster and compare it with a site beside the first buyer that commits to take hydrogen. If Hochwald is the first buyer, compare the route to Hochwald separately. Availability, electrical capacity, usable land under the overhead lines and a viable pipe route remain open. [Municipal land memo](https://sudwestfryslan.nl/wp-content/uploads/2024/03/Actieve-informatie-I-Strategische-aankoop-Bolsward.pdf#page=1) · [Industrial cluster map](https://pdc.sudwestfryslan.nl/wp-content/uploads/2022/12/Onderzoek-restwarmte-2022-Bolsward-Noord.pdf#page=9) · [Hydrogen feasibility study](https://www.repowered.nl/en/projecten/waterstofhub-bolsward/)

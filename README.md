@@ -1,6 +1,14 @@
 # Plotplan · Bolsward electrolyser
 
-Initial site search for the Energiestad Bolsward waterstofhub, based on public sources reviewed on 3 December 2026.
+**Selected concept parcel as of 3 December 2026 is BWD01 C 77 on Witmarsumerweg.** The parcel has 16,880 m² registered area. Ownership, release and land-use approval remain open. The later GIS screen found that the overhead power-line zone covers 88.3% of De Marne 61, so C 77 is the basis for the drawings.
+
+- [Site selection and engineering basis](site-selection.md)
+- [Editable Draw.io plot plan](design/bolsward-electrolyser-plot-plan.drawio)
+- [3D massing render](design/bolsward-electrolyser-3d.png)
+
+## Initial search
+
+Public-source shortlist for the Energiestad Bolsward waterstofhub before the detailed parcel overlay.
 
 **Start in Bolsward-West around the Marnezijl 110 kV station and the De Marne industrial area.** The municipal feasibility memo favors Bolsward-West for space and potential links to other developments. The national energy infrastructure assessment separately identifies Marnezijl as an electrolyser search area and models a maximum land take of 5 ha. The plant's actual footprint and connection requirements still need confirmation from the project team. [Municipal feasibility memo](https://sudwestfryslan.nl/wp-content/uploads/2025/05/Bijlage-1.-Memo-afronding-fase-1.0-waterstoffabriek.pdf#page=3) · [National assessment](https://www.rvo.nl/sites/default/files/2024-02/Integrale-Effectenanalyse-bijlagen-2-juni-2023-Progrgamma-Energiehoofdstructuur.pdf#page=477)
 
