@@ -2,7 +2,7 @@
 
 Public-source review, 3 December 2026. The connection under study is hydrogen export from the electrolyser.
 
-The later [parcel selection](site-selection.md) replaces De Marne 61 with BWD01 C 77 for concept design. The connection principles below describe the initial screen. C 77 is about 1.67 km from the nearest recorded natural-gas line and has no confirmed hydrogen connection.
+The later [parcel selection](site-selection.md) screens BWD01 C 77 as the concept test parcel in place of De Marne 61. The connection principles below describe the initial screen. C 77 is about 1.67 km from the nearest recorded natural-gas line and has no confirmed hydrogen connection.
 
 ## Where to start
 

@@ -1,6 +1,6 @@
 # Plotplan · Bolsward electrolyser
 
-**Selected concept parcel as of 3 December 2026 is BWD01 C 77 on Witmarsumerweg.** The parcel has 16,880 m² registered area. Ownership, release and land-use approval remain open. The later GIS screen found that the overhead power-line zone covers 88.3% of De Marne 61, so C 77 is the basis for the drawings.
+**BWD01 C 77 on Witmarsumerweg is a candidate for further screening.** The 16,880 m² parcel is the basis for the revised, PFD-led arrangement test. Full-plant fit, access, land availability and approval remain open. The detailed GIS screen found that the overhead power-line zone covers 88.3% of De Marne 61.
 
 - [Site selection and engineering basis](site-selection.md)
 - [Editable Draw.io plot plan](design/bolsward-electrolyser-plot-plan.drawio)
