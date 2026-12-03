@@ -12,6 +12,8 @@ Initial site search for the Energiestad Bolsward waterstofhub, based on public s
 
 No available or approved parcel was confirmed in the public sources reviewed. The municipal 2026 progress report says Essent indicated it wanted to lead the project in late 2025 and had started forming a consortium, with the municipality in a facilitating role. [Municipal progress report, p. 68](https://sudwestfryslan.nl/wp-content/uploads/2026/11/Bijlage-Bestuursrapportage-juni-juli-augustus-september-2026.pdf#page=68)
 
+See [gas and hydrogen connection screening](gas-connection.md) for the mapped gas corridors, the first plot to study for dedicated local offtake, and the status of the proposed backbone branch.
+
 ## Parcel screening
 
 1. Ask the [Energiestad Bolsward team](https://sudwestfryslan.nl/onderwerp/energiestad-bolsward-professionals/) for the current search map, any reserved parcels, and the project lead's land brief. Confirm electrical load, minimum contiguous area, equipment height, water needs, and how hydrogen will leave the site.
