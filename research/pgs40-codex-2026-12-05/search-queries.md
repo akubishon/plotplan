@@ -1,0 +1,95 @@
+# Search queries Codex ran
+
+- "62024CJ0224" "must be interpreted" technical measures management procedure storage hazardous threshold notification 2026 Rome
+- "Artikel 2.3" "gelijk aan of groter" Arbeidsomstandighedenbesluit 2022 toepasselijkheid gevaarlijke stoffen 2.3 drempelwaarde gelijk
+- "C-224/24" Seveso "must be interpreted" anticipated presence operating procedure physical maximum waste 2026 certificate court system cap operator actual accident waste
+- "Waterstof" "1,5" "Zuurstof" regeling ARIE 2022 Staatscourant Bijlage I gelijk aan of groter Arbeidsomstandighedenbesluit
+- "waterstof" "implementatie" "ongewijzigd" "50 ton" elektrolyse vergunningplicht Bal 2026 productie ondergrens AMvB chemicaliën 3.87b 3.73 elektrolyse
+- "waterstof" "onder de drempelwaarde" "elektrolyse" vergunningplicht 50 ton 2026 implementatie besluit industrie emissies internetconsultatie milieubelastende activiteit waterstof besluit industriële emissies waterstof onder 50 vergunning
+- "waterstof" "rechtstreekse werking" richtlijn industriële emissies 2026 waterstof elektrolyse toepassing oude richtlijn juli rechtstreekse werking categorie 4.2
+- ARIE Waterstof 1500 kg bijlage I 30% 5 ton waterstof Arbeidsomstandighedenregeling Nederlandse Arbeidsinspectie zuurstof 2026
+- ARIE waterstof 1500 kg 1,5 ton oxygen 60 ton aanvullende risico inventarisatie bijlage I nederland waterstof arbeidsinspectie 30% 2026
+- ARIE waterstof 1500 kg drempelwaarde waterstof 1500 zuurstof 60 ton arbeidsomstandighedenregeling bijlage I 2026 waterstof ARIE Nederlandse arbeidsinspectie
+- Besluit kwaliteit leefomgeving bijlage VII opslagtank voor gassen onderdeel B.2 propaan propeen 3.22 wetten.overheid.nl
+- Bkl bijlage VII onderdeel B 2 waterstof opslagtank waterstof Nederland afstanden 150 liter 76 2026 waterstof gasopslag referentiepunt elektrolyser externe veiligheidsafstanden buffers
+- Bolsward waterstof elektrolyser warmte injectie zuurstof vergunning PGS40 lozing Bolsward waterstof Wetterkip debiet
+- Brandweer Fryslân handreiking bluswatervoorziening en bereikbaarheid gemeente Súdwest-Fryslân brandweervoertuigen 2026 4,5 meter breedte
+- FUMO 2026 Omgevingsdienst Fryslân vervangen naam FUMO per 2026 vergunningsaanvraag Bolsward
+- Hynetwork waterstof specificaties invoeding druk 66 bar flow Nederlandse transport voorwaarden waterstofnetwerk debiet zuurstof RWZI Wetterskip Fryslân bedrijfsafvalwater Bolsward debiet lozen
+- Hynetwork waterstofnetwerk invoed capaciteit druk debiet connectie overeenkomst entry hydrogen quality delivery flow physical contract Netherlands network hydrogen 2026 official
+- ITM power Neptune V 5 MW datasheet 1000 Nm3/h 90 kg/h wet oxygen product 925 kg/h
+- Implementatie Rie 36864 inwerkingtreding december 2026 Nederland site:iplo.nl vergunning elektrolyse 50 ton per dag dynamische verwijzing
+- Nederland 2026 december implementatie herziene richtlijn industriële emissies 6.6 elektrolyse waterstof Besluit activiteiten leefomgeving inwerkingtreding milieubelastende activiteit waterstof productie industriele schaal
+- Nederland ARIE waterstof 1500 kg 1,5 ton arbeidsomstandighedenregeling aanwijzing waterstof ARIE 5 ton 1500 kg elektrolyse 2026
+- Nederlandse Emissieautoriteit waterstof productie elektrolyse 5 ton per dag ETS emissievergunning NEa capaciteit 2026
+- PGS 40 M externe veiligheid interne veiligheidsafstanden bufferopslag 75 kW tabel 1250 Nm3 per uur
+- PGS 40 debiet vergunning waterstof elektrolyse debiet exterieure veiligheid 2.5 kg per uur opslag 5 ton afstanden buffer
+- PGS 40 waterstof elektrolyse interne afstanden buffer opslag tube trailer M afstand 5 000 kg omgevingsregeling publicatiereeksgevaarlijkestoffen
+- PGS 40 waterstofproductie elektrolyse interne afstanden tabel buffer waterstof veiligheidsafstanden PGS 40 actuele versie
+- RIVM waterstofproductie elektrolyse elektrolyser kwantitatieve risicoanalyse rekenmethode 2026 elektrolyser algemene rekenvoorschrift
+- RIVM waterstofproductie elektrolyse omgevingsveiligheid rekenmethode 2026 elektrolyser waterstof productie Safeti NL
+- Regulation (EU) 2024/1244 "Electrolysis of water for the industrial production of hydrogen" tonnes per day Annex I below reporting 2027 data 2028
+- Veiligheidsregio Fryslân handreiking bluswatervoorziening bereikbaarheid 4,5 3,25 meter aslast Friesland brandweer weg breedte brug geactualiseerd
+- Wetterskip Fryslân grondwater onttrekken industrie overig doel 10 m3 per uur vergunning industriële onttrekking 150000 m3 zoet grondwater oppervlaktewater 2026
+- Wetterskip Fryslân industrie grondwater onttrekking 150000 m3 per jaar industriële toepassing provincie Fryslân vergunning drinkwater bedrijf Vitens capaciteitscheck Bolsward
+- Wetterskip Fryslân oppervlaktewater onttrekken industrie debiet vergunning 10 m³ per uur water onttrekken waterschapsverordening 2026
+- Wetterskip Fryslân waterschapsverordening grondwater onttrekken voor industriële toepassingen 150.000 m3 per jaar lozen oppervlaktewater koelwater rioolzuid Bolsward industriële proces water omgevingsvergunning water inname 2026
+- arbeidsomstandighedenregeling bijlage I part 2 waterstof "1500" ARIE 1,5 15 zuurstof 60 somregel arbeidsomstandighedenbesluit H2 elektrolyser
+- commerciële waterstofproductie drempel 1000 kg 50 ton per dag elektrolyse IPLO kleinschalige waterstof december 2024 direct rechtstreekse werking
+- https://iplo.nl/thema/externe-veiligheid/publicatiereeks-gevaarlijke-stoffen-pgs/overzicht-pgs-richtlijnen/
+- https://itm-power-assets.s3.eu-west-2.amazonaws.com/Neptune_V_Spec_Sheet_2_8_a3f68d4e43.pdf
+- https://publicatiereeksgevaarlijkestoffen.nl/publicaties/pgs40/
+- https://www.emissieautoriteit.nl/regelgeving/eu-ets-stationair/deelnamecriteria
+- https://www.hynetwork.nl/sites/hynetwork/files/2026-07/general-terms-and-conditions-connection-entry-annex-12-pressure-specification.pdf
+- https://www.rivm.nl/omgevingsveiligheid/handboek/stappenplannen/bepalen-afstanden-en-gebieden/plaatsgebonden-risico
+- hydrogen electrolyse 50 ton per dag 2026 Bal Nederland besluit implementatie richtlijn industriële emissies 2026 50 ton per dag waterstof elektrolyse Nederland waterstofproductie drempel 2026 IPLO 5 december
+- lozen bedrijfsafvalwater gemeente Súdwest-Fryslân op riool Bolsward Wetterskip Fryslân vergunning debiet bedrijf oppervlaktewater lozen rechtstreeks rwzi
+- omgevingsveiligheid waterstof elektrolyse opslagtank waterstof 13 m³ externe veiligheidsafstand Bkl waterinhoud waterstof gasvormig tank druk IPLO
+- omgevingsvergunning waterstofproductie door elektrolyse beneden 50 ton per dag 2026 inwerkingtreding Nederland Bal officiële bekendmakingen 50 ton
+- omgevingswet Bkl bijlage VII E.13 risicovolle activiteiten waterstof drempel 1000 100 000 voorbeeld waterstof E.13 berekenen insluitsysteem
+- omgevingswet richtlijn industriële emissies 1 juli 2026 doorwerking kleinere elektrolysers direct Bal na niet tijdige implementatie site:iplo.nl
+- omgevingswet waterstofproductie elektrolyse 50 ton per dag rechtstreeks doorwerking 1 juli 2026 bevoegd gezag Bal aanvraag waterstof basischemie kleinschalige 2026 vergunningsplicht
+- rekenmethode elektrolyser RIVM waterstof elektrolysers omgevingsveiligheid QRA stand december 2026 module VII
+- site:ec.europa.eu guidance hydrogen production electrolysis threshold 5 tonnes per day EU ETS no direct emissions electrolysers zero-emission installations
+- site:eerstekamer.nl 36.864 herziening richtlijn industriële emissies 2026 november december status wet inwerkingtreding
+- site:emissieautoriteit.nl productie waterstof vijf 5 ton per dag elektrolyse EU ETS waterstof 5 ton per dag emissievergunning elektrolyser waterstof hernieuwbaar 2026
+- site:eur-lex.europa.eu "6.6. Electrolysis for the production of hydrogen" 2024/1785
+- site:eur-lex.europa.eu 2012/18 "oxidising gases" "flammable gases" "Part 2" note 4 physical hazards
+- site:eur-lex.europa.eu 2012/18 'quantities equal to or in excess of' Article 3 lower-tier likely to be present maximum at any one time
+- site:eur-lex.europa.eu 2012/18/EU "Hydrogen" "Oxygen" "1333-74-0" 5 50 200 2000
+- site:eur-lex.europa.eu 2024/1244 "hydrogen" "megawatts" electrolysis industrial emissions portal reporting threshold production capacity 2027 first reporting
+- site:eur-lex.europa.eu Seveso waterstof 5 50 ton bijlage I hoeveelheden kunnen zijn voorzien 2 procent sommatieregel
+- site:eur-lex.europa.eu production of hydrogen H2 and synthesis gas production capacity exceeding 5 tonnes per day electrolysis emissions trading annex I 2023/959
+- site:hynetwork.nl hydrogen network connection requirements 66.2 barg quality entry producer pressure hydrogen Netherlands
+- site:hynetwork.nl pressure specification October 2026 30 50 hydrogen technical specifications pressure temperature capacity October 2025 November 2026
+- site:iplo.nl "waterstof" "chemische productenindustrie" waterstof elektrolyse 50 ton vergunning Bal produceren industriële schaal niet ippc
+- site:iplo.nl PGS 40 vergunningverleners toepassen april 2026 BBT document nog niet aangewezen
+- site:iplo.nl Seveso inrichting bepalen opslag waterstof maximumhoeveelheden aanwezig kunnen zijn transport terrein 5 ton zuurstof 200
+- site:iplo.nl bijlage VII E basischemie waterstof elektrolyse berekenen plaatsgebonden risico aandachtsgebieden vergunning milieubelastende activiteit artikel 3.73
+- site:iplo.nl elektrolyse waterstof 50 ton per dag vergunning Nederland december 2026 Bal elektrolyse RIE implementatie
+- site:iplo.nl externe veiligheid berekenen elektrolyser waterstof productie RIVM rekenvoorschrift waterstofinstallaties compressoren tubetrailer vullen productie
+- site:iplo.nl lozingsactiviteit bedrijfsafvalwater vuilwaterriool oppervlaktewater zuiveringtechnisch werk vergunning direct indirect chemische industrie elektrolyse
+- site:iplo.nl omgevingsveiligheid produceren waterstof elektrolyse externe veiligheid bijlage VII waterstof opslag gasflessen tank
+- site:iplo.nl opslagtank gassen waterstof 150 liter drukhouder 2026 Bal 3.2.7 procestank
+- site:iplo.nl produceren waterstof elektrolyse vergunning waterstof productie electrolysers Nederland basischemie kleinschalig art Bal waterstof
+- site:iplo.nl waterstof elektrolyse vergunning chemische producten industriële schaal productie waterstof 2026 Bal elektrolyser waterstof productie
+- site:iplo.nl waterstof elektrolyse waterstof opslag 5 ton 1000 kg 50 MW omgevingsvergunning waterstofproductie drempel richtlijn industriele emissies
+- site:iplo.nl waterstof tank gasvormig opslagtank 1000 liter verplicht drukvat proces buffervat onderdeel proces art 3.22 3.24 waterstof besluit kwaliteit leefomgeving
+- site:nlarbeidsinspectie.nl ARIE drempelwaarden waterstof zuurstof sommatieregel bijlage 2026 arbeidsomstandighedenregeling
+- site:nlarbeidsinspectie.nl ARIE waterstof drempelwaarde 1500 kg 1,5 ton sommatie
+- site:officielebekendmakingen.nl Arbobesluit artikel 2.3 "gelijk aan of groter zijn dan" drempelwaarden artikel 2.3 beschikbaar al dan niet tijdelijk
+- site:officielebekendmakingen.nl na 1 juli 2026 waterstof elektrolyse industriële emissies besluit implementatie 2026 36 864 inwerkingtreding november onder 50 ton Bal waterstof
+- site:rijksoverheid.nl of site:internetconsultatie.nl ontwerpbesluit "waterstof" "50 ton per dag" vergunningplicht waterstof onder 50 ton per dag elektrolyse Bal 3.3 implementatie Richtlijn industriële emissies 2026
+- site:rivm.nl waterstof buisleidingen gevaarlijke stoffen 16 bar waterstof 16 bar grens leiding vervoer waterstof Bal waterstof 2026
+- site:rivm.nl waterstof elektrolysers omgevingsveiligheid QRA rekenmethode  elektrolyser externe veiligheidsafstanden 2025 2026
+- site:rivm.nl waterstof omgevingsveiligheid rekenmethodiek elektrolyser waterstofproductie modellering productie risicoanalyse elektrolyse
+- site:rivm.nl waterstofproductie door middel van elektrolyse rekenvoorschrift omgevingsveiligheid QRA waterstofproductie rekenmethode IenW
+- site:wetten.overheid.nl 3.72 Waterstof Besluit activiteiten leefomgeving 3.73 basischemie 2026
+- site:wetten.overheid.nl BWBR Arbeidsomstandighedenbesluit artikel 2.3 gelijk aan of groter drempelwaarde ARIE 2.3a kwantiteit werkelijk aanwezig kunnen zijn stof
+- site:wetterskipfryslan.nl Bolsward waterstof rwzi zuurstof waterstof elektrolyse Vitens afname capaciteit bedrijven aansluiting Fryslân
+- site:wetterskipfryslan.nl bedrijfsafvalwater direct lozen op de rioolwaterzuivering lozingsvergunning proceswater rechtstreeks lozen bedrijfsafvalwater BAL oppervlaktewater keur
+- site:wetterskipfryslan.nl bedrijfsafvalwater lozen oppervlaktewater riool vergunning debiet koelwater bedrijf
+- vergunn|regelgeving|hynetwork|lozen|seveso|debietgrens|afnamecontract|waterwet
+- vergunn|regelgev|richtlijn|pgs|seveso|brzo|debiet|maximaal|buffer|regelwerk|afname
+- visualpfd
+- wetgeving|wetgev|regelgeving|omgev|vergunn|vergunning|seveso|PGS.{0,3}40|PED|ATEX|gasunie|hynetwork|netbeheerder|EIGA
